@@ -58,12 +58,12 @@ Configuração de conexão (H2 em memória):
 
 > Atenção: o banco é em memória (`create-drop`), dados não persistem após parada da aplicação.
 
-## 🧩 Dados de origem
+## Dados de origem
 
 - Arquivo CSV importado automaticamente em startup:
   - `src/main/resources/Movielist.csv`
 
-## 🧪 Testes
+## Testes
 
 - Teste de integração principal:
   - `ProducerAwardControllerIntegrationTest`
